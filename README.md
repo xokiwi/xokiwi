@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi there, I'm Sarugesh (Specter) 👋</h1>
+  <h1>Hi there, I'm Sarugesh  👋</h1>
   <p><b>Computer Science & Engineering Undergrad | Cybersecurity Enthusiast | AI & Embedded Systems Builder</b></p>
 </div>
 
